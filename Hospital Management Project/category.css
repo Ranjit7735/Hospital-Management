@@ -1,5 +1,4 @@
-
-        * {
+ * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -55,7 +54,7 @@
     }
 
     .header-nav a.active {
-      color: #000;
+      color: rgba(2, 203, 138, 1);
       font-weight: 700;
     }
 
@@ -109,13 +108,28 @@
             padding: 40px 30px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.1);
             text-align: center;
-            transition: transform 0.3s, box-shadow 0.3s;
+            border-top: 4px solid rgba(43, 108, 176, 1);
+        }
+        .category-card2 {
+            background: #fff;
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top: 4px solid rgba(56, 161, 105, 1);
+        }
+        .category-card3 {
+            background: #fff;
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            border-top:4px solid rgba(221, 107, 32, 1);
         }
 
-        .category-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
-        }
+
+
+        
 
         .category-icon {
             width: 80px;
@@ -129,9 +143,9 @@
             color: white;
         }
 
-        .pharma-icon { background: linear-gradient(135deg, #2196F3, #1976D2); }
-        .herbal-icon { background: linear-gradient(135deg, #4CAF50, #388E3C); }
-        .nutra-icon { background: linear-gradient(135deg, #FF9800, #F57C00); }
+        .pharma-icon { background: rgba(219, 234, 254, 1); }
+        .herbal-icon { background: rgba(220, 252, 231, 1);}
+        .nutra-icon { background:rgba(255, 237, 213, 1);}
 
         .category-card h3 {
             font-size: 1.5rem;
@@ -148,26 +162,22 @@
         .category-button {
             padding: 12px 25px;
             border: none;
-            border-radius: 25px;
+            border-radius: 8px;
             cursor: pointer;
             font-weight: bold;
-            transition: all 0.3s;
             text-decoration: none;
             display: inline-block;
+            
         }
 
-        .explore-pharma { background: #2196F3; color: white; }
-        .explore-herbal { background: #4CAF50; color: white; }
-        .explore-nutra { background: #FF9800; color: white; }
+        .explore-pharma { background: rgba(43, 108, 176, 1); color: white; }
+        .explore-herbal { background: rgba(56, 161, 105, 1); color: white; }
+        .explore-nutra { background: rgba(221, 107, 32, 1); color: white; }
 
-        .category-button:hover {
-            transform: scale(1.05);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-
+        
         /* Features Section */
         .features {
-            background: #f8f9fa;
+            background:rgba(243, 244, 246, 1);
             padding: 60px 0;
         }
 
@@ -187,7 +197,7 @@
         .feature-icon {
             width: 50px;
             height: 50px;
-            background: #2196F3;
+            background:  rgba(219, 234, 254, 1);
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -196,6 +206,33 @@
             font-size: 1.2rem;
             flex-shrink: 0;
         }
+        .feature-icon2 {
+            width: 50px;
+            height: 50px;
+            background:rgba(220, 252, 231, 1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .feature-icon3 {
+            width: 50px;
+            height: 50px;
+            background:rgba(255, 237, 213, 1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        
+
 
         .feature-content h4 {
             font-size: 1.1rem;
@@ -232,7 +269,7 @@
 
         /* Partner Section */
         .partner-section {
-            background: linear-gradient(135deg, #2196F3, #1976D2);
+            background:linear-gradient(90deg, #2B6CB0 0%, #1D4ED8 100%);
             color: white;
             padding: 60px 0;
             text-align: center;
@@ -254,17 +291,11 @@
             color: #2196F3;
             padding: 15px 30px;
             border: none;
-            border-radius: 25px;
+            border-radius: 8px;
             font-weight: bold;
-            cursor: pointer;
-            transition: all 0.3s;
         }
 
-        .contact-btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-        }
-
+        
         /* Footer */
       .footer {
       width: 100%;
